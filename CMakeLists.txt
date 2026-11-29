@@ -27,7 +27,7 @@ project(tilp_and_gfm C)
 
 message(STATUS "Detected system: ${CMAKE_SYSTEM_NAME} - host processor: ${CMAKE_HOST_SYSTEM_PROCESSOR}")
 
-set(CMAKE_INTERPROCEDURAL_OPTIMIZATION TRUE)
+set(CMAKE_INTERPROCEDURAL_OPTIMIZATION FALSE)
 include(GNUInstallDirs)
 
 set(CMAKE_C_STANDARD 99)
