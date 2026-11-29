@@ -32,6 +32,7 @@ include(GNUInstallDirs)
 
 set(CMAKE_C_STANDARD 99)
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -W -Wall -Wextra -Wno-unused-parameter -Werror=shadow -Werror=write-strings -Wredundant-decls -Werror=format -Werror=format-nonliteral -Werror=format-security -Werror=declaration-after-statement -Werror=implicit-function-declaration -Werror=date-time -Werror=missing-prototypes -Werror=return-type -Werror=pointer-arith ")
+set(CMAKE_VERBOSE_MAKEFILE TRUE)
 
 if(APPLE)
     add_definitions(-D__MACOSX__)
@@ -67,5 +68,5 @@ foreach(file ${files})
     include(${file})
 endforeach()
 
-add_subdirectory(gfm/trunk)
+# add_subdirectory(gfm/trunk)
 add_subdirectory(tilp/trunk)
