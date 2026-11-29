@@ -120,7 +120,9 @@ int main(int argc, char *argv[])
 	g_setenv("G_MESSAGES_DEBUG", "all", /* overwrite = */ FALSE);
 
 	/* Init the tilp core */
-	tilp_init(&argc, &argv);
+	if(int ret = tilp_init(&argc, &argv)) {
+		return ret;
+	}
 
 	/* Init GTK+ */
 	gtk_init(&argc, &argv);
