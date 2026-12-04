@@ -52,7 +52,7 @@ set(SRC_FILES
 add_executable(tilp2 ${SRC_FILES})
 
 # External deps
-pkg_check_modules(DEPS REQUIRED gtk+-2.0 glib-2.0 ticonv tifiles2 ticables2 ticalcs2 zlib)
+pkg_check_modules(DEPS REQUIRED gtk+-2.0 glib-2.0 ticonv tifiles2 ticables2 ticalcs2 zlib libusb-1.0 libarchive)
 string(REPLACE ";" " " DEPS_LDFLAGS "${DEPS_LDFLAGS}")
 find_package(Iconv REQUIRED)
 find_package(GTK2 REQUIRED gtk)
