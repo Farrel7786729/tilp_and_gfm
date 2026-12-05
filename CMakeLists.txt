@@ -44,15 +44,6 @@ elseif(WIN32)
     add_definitions(-D__WIN32__)
 endif()
 
-# i18n support checking
-include(FindGettext)
-include(FindIntl)
-if(Intl_FOUND AND GETTEXT_FOUND)
-    set(ENABLE_NLS 1)
-    add_definitions(-DENABLE_NLS=1)
-else()
-    message(WARNING "The Intl and GetText libs are needed for translations - English only will be available")
-endif()
 set(LOCALEDIR "${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_LOCALEDIR}")
 
 # Global defines
